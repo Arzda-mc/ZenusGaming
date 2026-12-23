@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://arzda-mc.github.io/ZenusGaming/sitemap.xml
